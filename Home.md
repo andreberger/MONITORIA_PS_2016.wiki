@@ -7,11 +7,21 @@ Ao Repositório de exemplos de HTML e outras Linguagens Web afins!!! Neste Repos
 * Conseitos Básicos de JavaScript
 * Framework Bootstrap
 
-# HTML
+## HTML
 
-HTML (abreviação para a expressão inglesa HyperText Markup Language, que significa Linguagem de Marcação de Hipertexto) é uma linguagem de marcação utilizada na construção de páginas na Web. Documentos HTML podem ser interpretados por navegadores. A tecnologia é fruto da junção entre os padrões HyTime e SGML.
+**HTML** (abreviação para a expressão inglesa HyperText Markup Language, que significa Linguagem de Marcação de Hipertexto) é uma linguagem de marcação utilizada na construção de páginas na Web. Documentos HTML podem ser interpretados por navegadores. A tecnologia é fruto da junção entre os padrões HyTime e SGML.
+
+## Edição de documentos HTML
+
+Os documentos em HTML são arquivos de texto simples que podem ser criados e editados em qualquer editor de textos comum, como o Bloco de Notas do Windows, ou o TextEdit, do Macintosh. Para facilitar a produção de documentos, no mercado existem editores HTML específicos, com recursos sofisticados, que facilitam a realização de tarefas repetitivas, inserção de objetos, elaboração de tabelas e outros recursos (Ver lista abaixo). Basicamente dividem-se em dois tipos:
+
+*Editores de texto fonte: inserem automaticamente as etiquetas, orientando a inserção de atributos e marcações
+*Editores WYSIWYG: oferecem ambiente de edição com um "esboço" resultado final das marcações
 
 ## Estrutura básica de um documento
+
+A estrutura básica de um documento HTML (Hyper Text Markup Language - Linguagem de Marcação de Hypertexto), apresenta as seguintes marcações:
+
 ```html
 <!DOCTYPE html>
 <html>
