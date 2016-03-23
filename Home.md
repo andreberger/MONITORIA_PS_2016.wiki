@@ -15,8 +15,8 @@ Ao Repositório de exemplos de HTML e outras Linguagens Web afins!!! Neste Repos
 
 Os documentos em HTML são arquivos de texto simples que podem ser criados e editados em qualquer editor de textos comum, como o Bloco de Notas do Windows, ou o TextEdit, do Macintosh. Para facilitar a produção de documentos, no mercado existem editores HTML específicos, com recursos sofisticados, que facilitam a realização de tarefas repetitivas, inserção de objetos, elaboração de tabelas e outros recursos (Ver lista abaixo). Basicamente dividem-se em dois tipos:
 
-*Editores de texto fonte: inserem automaticamente as etiquetas, orientando a inserção de atributos e marcações
-*Editores WYSIWYG: oferecem ambiente de edição com um "esboço" resultado final das marcações
+* Editores de texto fonte: inserem automaticamente as etiquetas, orientando a inserção de atributos e marcações
+* Editores WYSIWYG: oferecem ambiente de edição com um "esboço" resultado final das marcações
 
 ## Estrutura básica de um documento
 
