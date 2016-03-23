@@ -32,7 +32,7 @@ HTML (abreviação para a expressão inglesa HyperText Markup Language, que sign
 
     <img src="endereço_de_uma_imagem.jpg" />
 
-    <a href="http://www.wikipedia.org">Wikipedia, A Enciclopédia Livre</a>
+    <a href="http://www.kbsystem.com.br">KBSYSTEM - André Kroetz Berger</a>
     </body>
 </html>
 ```
