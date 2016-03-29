@@ -14,7 +14,7 @@
 
 **Títulos**
 
-Títulos são definidos com as tags <h1> a <h6>. A <h1> define o título maior. A <h6> define o título menor.
+Títulos são definidos com as tags ```html<h1>``` a ```html<h6>. A ```html<h1>``` define o título maior. A ```html<h6>``` define o título menor.
 
 ```html
 <h1>Este é um título</h1>
